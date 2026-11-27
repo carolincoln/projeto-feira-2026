@@ -2,7 +2,7 @@
     height: 80vh;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    /* justify-content: center; */
     align-items: center;
     gap: 0.5em;
     margin-top: 5vh;
@@ -10,7 +10,7 @@
 }
 
 #projetos h1 {
-    font-size: clamp(2em, 5vw, 2.5em);
+    font-size: clamp(1.75em, 5vw, 2em);
     color: #FF5930;
     text-decoration: underline;
     text-align: center;
@@ -87,14 +87,14 @@
 @media (max-width: 800px) {
 
     #projetos {
-        height: 180vh;
-        margin-top: 0;
+        height: 160vh;
+        margin-top: 5vh;
     }
     
     .container {
         display: flex;
         flex-direction: column;
-        height: 135vh;
+        height: 130vh;
         width: auto;
         background-color: white;
         padding: 0;
