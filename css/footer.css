@@ -4,14 +4,16 @@ footer {
     flex-direction: column;
     height: 25vh;
     gap: 1em;
-    margin-top: 30vh;
+    margin-top: 5vh;
+    margin-bottom: 5vh;
 }
 
 footer img {
-    height: 15vh;
+    height: clamp(10vh, 10em, 25vh);
 }
 
 footer a {
+    font-size: clamp(1.1em, 2vw, 1.25em);
     color: blue;
 }
 
@@ -19,9 +21,14 @@ footer a:hover {
     color:darkblue;
 }
 
+footer span {
+    font-size: clamp(1.1em, 2vw, 1.25em);
+}
+
 @media (max-width: 800px) {
     
     footer {
-        height: 40vh;
+        height: 30vh;
+        margin-bottom: 2vh;
     }
 }

@@ -3,7 +3,7 @@
     display: flex;
     flex-direction: row;
     align-items: center;
-    justify-content: space-around;    
+    justify-content: space-around;  
 }
 
 #sobre img {
@@ -12,7 +12,7 @@
 }
 
 #sobre span {
-    font-size: clamp(0.5em, 5vw, 1.5em);
+    font-size: clamp(1em, 5vw, 1.75em);
     text-align: justify;
     width: 50%;
 }
@@ -22,8 +22,9 @@
     flex-direction: column;
     align-items: center;
     gap: 0.25em;
-    font-size: 1.5em;
-
+    font-size: clamp(1em, 5vw, 2em);
+    text-align: center;
+    color: #FF5930;
 }
 
 #sobre div hr {
@@ -31,19 +32,16 @@
     color: #FF5930;
 }
 
-#sobre div h2 {
-    font-size: clamp(1em, 5vw, 1.5em);
-    align-items: center;
-    color: #FF5930;
-}
-
-
 @media (max-width: 800px)
 {
     #sobre {
         flex-direction: column-reverse;
         height: auto;
         justify-content: space-around;
+    }
+
+    #sobre div {
+        font-size: clamp(1em, 5vw, 1.5em);
     }
 
     #sobre img {

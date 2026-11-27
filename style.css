@@ -1,9 +1,16 @@
 * {
     /* border: solid; */
     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-    height: auto;
+    min-height: 100dvh;
+}
+
+html {
+    font-size: 100%;
+    -webkit-text-size-adjust: 100%; /*iOS */
 }
 

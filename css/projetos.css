@@ -5,12 +5,16 @@
     justify-content: center;
     align-items: center;
     gap: 0.5em;
+    margin-top: 5vh;
+    overflow-x: scroll;
 }
 
 #projetos h1 {
-    font-size: clamp(1.5em, 5vw, 2em);
+    font-size: clamp(1em, 5vw, 2.5em);
     color: #FF5930;
     text-decoration: underline;
+    text-align: center;
+    margin-bottom: 2vh;
 }
 
 .container {
@@ -20,7 +24,7 @@
     flex-direction: row;
     align-items: center;
     justify-content: space-around;
-    height: 50vh;
+    height: 60vh;
     width: 70vw;
 }
 
@@ -30,8 +34,8 @@
     display: flex;
     flex-direction: column;
     max-height: 85%;
-    max-width: 25%;
-    padding:15px;
+    max-width: 30%;
+    padding: 5px;
     color: #fff;
     text-align: center;
     text-decoration: none;
@@ -51,47 +55,53 @@
 }
 
 .container a .title {
-    font-size: clamp(1.5em, 5vw, 2em);
+    font-size: clamp(1.5em, 5vw, 2.5em);
     font-weight: bold;
-    margin-top: 10%;
+    margin-top: 5%;
     text-align: center;
 }
 
 .container a .title2 {
-    font-size: clamp(1em, 5vw, 1.25em);
+    font-size: clamp(1em, 5vw, 2em);
     font-weight: bold;
-    margin-top: 10%;
+    margin-top: 5%;
     text-align: center;
 }
 
 .container a .title3 {
-    font-size: clamp(1em, 5vw, 1.15em);
+    font-size: clamp(1em, 5vw, 1.95em);
     font-weight: bold;
-    margin-top: 10%;
+    margin-top: 5%;
     text-align: center;
 }
 
 .container a .sobre {
-    font-size: 1em;
+    font-size: 1.5em;
+}
+
+.container a .sobre2 {
+    font-size: 1.5em;
+    margin-bottom: 5%;
 }
 
 @media (max-width: 800px) {
 
     #projetos {
-        height: 120vh;
+        height: 150vh;
+        margin-top: 0;
     }
     
     .container {
         display: flex;
         flex-direction: column;
-        height: 100vh;
-        width: 100vw;
+        height: 135vh;
+        width: auto;
         background-color: white;
-        gap: 5px;
+        padding: 0;
     }
 
     .container a {
         max-height: 40%;
-        max-width: 40%;
+        max-width: 50%;
     }
 }
