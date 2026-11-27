@@ -4,6 +4,7 @@ footer {
     flex-direction: column;
     height: 25vh;
     gap: 1em;
+    margin-top: 30vh;
 }
 
 footer img {
@@ -12,12 +13,10 @@ footer img {
 
 footer a {
     color: blue;
-    transition: 1s;
-    transform: scale(1, 1);
 }
 
 footer a:hover {
-    transform: scale(1.25, 1.25);
+    color:darkblue;
 }
 
 @media (max-width: 800px) {

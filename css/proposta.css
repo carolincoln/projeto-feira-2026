@@ -1,7 +1,7 @@
 #proposta {
     display: flex;
     height: 50vh;
-    justify-content:space-around;
+    justify-content: space-around;
     align-items: center;
 }
 
@@ -11,10 +11,12 @@
     align-items: center;
     gap: 0.5em;
     font-size: 1.5em;
+    color: #FF5930;
 }
 
 #proposta hr {
     width: 100%;
+    color: #FF5930;
 }
 
 #proposta img {
@@ -24,11 +26,11 @@
 #proposta span {
     text-align: justify;
     width: 50%;
-    font-size: clamp(0.5em, 5vw, 1.25em);
+    font-size: clamp(0.5em, 5vw, 1.5em);
 }
 
 @media (max-width: 800px) {
-    
+
     #proposta {
         display: flex;
         flex-direction: column;
